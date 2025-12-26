@@ -27,6 +27,9 @@
 		1FA994702EFECC9500ADD89B /* SPM-MVVMC-RickandMorty.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SPM-MVVMC-RickandMorty.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		1FA994862EFECC9600ADD89B /* SPM-MVVMC-RickandMortyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "SPM-MVVMC-RickandMortyTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		1FA994902EFECC9600ADD89B /* SPM-MVVMC-RickandMortyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "SPM-MVVMC-RickandMortyUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		1FA994A42EFEDB1B00ADD89B /* RMCore */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = RMCore; path = Packages/Core/RMCore; sourceTree = "<group>"; };
+		1FA994A52EFEDC4100ADD89B /* RMFeatures */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = RMFeatures; path = Packages/Features/RMFeatures; sourceTree = "<group>"; };
+		1FA994A62EFEDC5300ADD89B /* RMUI */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = RMUI; path = Packages/UIComponents/RMUI; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -92,6 +95,9 @@
 				1FA994892EFECC9600ADD89B /* SPM-MVVMC-RickandMortyTests */,
 				1FA994932EFECC9600ADD89B /* SPM-MVVMC-RickandMortyUITests */,
 				1FA994712EFECC9500ADD89B /* Products */,
+				1FA994A42EFEDB1B00ADD89B /* RMCore */,
+				1FA994A52EFEDC4100ADD89B /* RMFeatures */,
+				1FA994A62EFEDC5300ADD89B /* RMUI */,
 			);
 			sourceTree = "<group>";
 		};
@@ -294,7 +300,7 @@
 				INFOPLIST_FILE = "SPM-MVVMC-RickandMorty/Info.plist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -322,7 +328,7 @@
 				INFOPLIST_FILE = "SPM-MVVMC-RickandMorty/Info.plist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
