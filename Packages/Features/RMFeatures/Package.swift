@@ -5,17 +5,33 @@ import PackageDescription
 
 let package = Package(
     name: "RMFeatures",
+    platforms: [.iOS(.v13)],
     products: [
-        // Products define the executables and libraries a package produces, making them visible to other packages.
-        .library(
-            name: "RMFeatures",
-            targets: ["RMFeatures"]),
+        .library(name: "RMFeatures", targets: ["RMFeatures"]),
+    ],
+    dependencies: [
+        .package(url: "https://github.com/SnapKit/SnapKit.git", .upToNextMajor(from: "5.0.1")),   // 1. Dışarıdan gelen kütüphane
+        
+        /*
+            2. SENİN LOCAL PAKETLERİN (Kardeşler)
+            Mantık: Şu an 'Features/RMFeatures' klasöründeyiz.
+            ../ diyerek Features klasörüne çıkıyoruz.
+            ../ diyerek Packages klasörüne çıkıyoruz.
+            Sonra Core/RMCore yoluna giriyoruz.
+         */
+        .package(path: "../../Core/RMCore"),
+        .package(path: "../../UIComponents/RMUI")
     ],
     targets: [
-        // Targets are the basic building blocks of a package, defining a module or a test suite.
-        // Targets can depend on other targets in this package and products from dependencies.
         .target(
-            name: "RMFeatures"),
+            name: "RMFeatures",
+            dependencies: [
+                "SnapKit",
+                // Local paketleri burada Target'a bağlıyoruz
+                .product(name: "RMCore", package: "RMCore"),
+                .product(name: "RMUI", package: "RMUI")
+            ]
+        ),
         .testTarget(
             name: "RMFeaturesTests",
             dependencies: ["RMFeatures"]

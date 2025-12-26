@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1FBC8CBF2EFF0B9E000A5D42 /* RMCore in Frameworks */ = {isa = PBXBuildFile; productRef = 1FBC8CBE2EFF0B9E000A5D42 /* RMCore */; };
+		1FBC8CC12EFF0B9E000A5D42 /* RMFeatures in Frameworks */ = {isa = PBXBuildFile; productRef = 1FBC8CC02EFF0B9E000A5D42 /* RMFeatures */; };
+		1FBC8CC32EFF0B9E000A5D42 /* RMUI in Frameworks */ = {isa = PBXBuildFile; productRef = 1FBC8CC22EFF0B9E000A5D42 /* RMUI */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		1FA994872EFECC9600ADD89B /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -68,6 +74,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1FBC8CC12EFF0B9E000A5D42 /* RMFeatures in Frameworks */,
+				1FBC8CBF2EFF0B9E000A5D42 /* RMCore in Frameworks */,
+				1FBC8CC32EFF0B9E000A5D42 /* RMUI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -98,6 +107,7 @@
 				1FA994A42EFEDB1B00ADD89B /* RMCore */,
 				1FA994A52EFEDC4100ADD89B /* RMFeatures */,
 				1FA994A62EFEDC5300ADD89B /* RMUI */,
+				1FBC8CBD2EFF0B9E000A5D42 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -109,6 +119,13 @@
 				1FA994902EFECC9600ADD89B /* SPM-MVVMC-RickandMortyUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		1FBC8CBD2EFF0B9E000A5D42 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -131,6 +148,9 @@
 			);
 			name = "SPM-MVVMC-RickandMorty";
 			packageProductDependencies = (
+				1FBC8CBE2EFF0B9E000A5D42 /* RMCore */,
+				1FBC8CC02EFF0B9E000A5D42 /* RMFeatures */,
+				1FBC8CC22EFF0B9E000A5D42 /* RMUI */,
 			);
 			productName = "SPM-MVVMC-RickandMorty";
 			productReference = 1FA994702EFECC9500ADD89B /* SPM-MVVMC-RickandMorty.app */;
@@ -303,6 +323,7 @@
 				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -331,6 +352,7 @@
 				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -577,6 +599,21 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1FBC8CBE2EFF0B9E000A5D42 /* RMCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RMCore;
+		};
+		1FBC8CC02EFF0B9E000A5D42 /* RMFeatures */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RMFeatures;
+		};
+		1FBC8CC22EFF0B9E000A5D42 /* RMUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RMUI;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1FA994682EFECC9500ADD89B /* Project object */;
 }
