@@ -15,6 +15,7 @@ Bu projenin adım adım yapım rehberi için Medium makalemi okuyabilirsiniz:
 * **Layout:** SnapKit
 * **Görsel İndirme:** Kingfisher
 
+
 ### 🏗 Modüler Yapı (Folder Structure)
 Proje fiziksel olarak 3 ana pakete ayrılmıştır:
 * 📦 **RMCore:** Network katmanı, Modeller ve Yardımcı araçlar.
@@ -23,3 +24,5 @@ Proje fiziksel olarak 3 ana pakete ayrılmıştır:
 
 ### 📸 Ekran Görüntüsü
 *<img width="1076" height="828" alt="Screenshot 2025-12-26 at 23 06 40" src="https://github.com/user-attachments/assets/9d0da578-23f4-4ad4-bd4d-8f9ecbd7af83" />*
+<br>
+<img width="319" height="870" alt="Screenshot 2025-12-26 at 23 17 07" src="https://github.com/user-attachments/assets/0c32c498-26a6-4100-af2a-1f1cce703d19" />
