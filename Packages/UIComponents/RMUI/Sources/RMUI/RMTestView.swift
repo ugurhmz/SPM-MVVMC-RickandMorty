@@ -15,6 +15,7 @@ public class RMTestView: UIView {
         label.text = "RMUI & Snapkit ~> WORKED 😽"
         label.textColor = .white
         label.textAlignment = .center
+        label.numberOfLines = 3
         return label
     }()
     

@@ -12,24 +12,25 @@ import UIKit
 
 public class RMHomeViewController: UIViewController {
     
-    private let rmTestView: UIView = {
-        let view = UIView()
+    private let rmTestView: RMTestView = {
+        let view = RMTestView()
         return view
     }()
     
     override public func viewDidLoad() {
         super.viewDidLoad()
+        view.backgroundColor = .white
         setupUI()
     }
     
     private func setupUI() {
         view.addSubview(rmTestView)
         rmTestView.snp.makeConstraints { make in
-            make.width.height.equalTo(200)
+            make.width.height.equalTo(300)
             make.center.equalToSuperview()
         }
        
-        print("RMCore servisi tetikleniyor...") // 2. RMCore Paketinden Veri Çekme testi
+        print("(1) RMCore servisi tetikleniyor...") // 2. RMCore Paketinden Veri Çekme testi
         RMService.shared.fetchCharacters()
     }
 }

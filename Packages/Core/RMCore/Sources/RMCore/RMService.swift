@@ -17,7 +17,7 @@ public final class RMService: @unchecked Sendable {
     
     public func fetchCharacters() {
         let url = "https://rickandmortyapi.com/api/character"
-        print("[RMCore] İstek atılıyor: \(url)")
+        print("(2) [RMCore] İstek atılıyor: \(url)")
         
         AF.request(url).responseDecodable(of: RMCharacterResponse.self) { response in
             switch response.result {
