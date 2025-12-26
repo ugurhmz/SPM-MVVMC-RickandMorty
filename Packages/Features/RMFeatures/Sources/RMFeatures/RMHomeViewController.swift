@@ -1,5 +1,5 @@
 //
-//  File.swift
+//  RMHomeViewController.swift
 //  RMFeatures
 //
 //  Created by rico on 26.12.2025.
@@ -29,7 +29,7 @@ public class RMHomeViewController: UIViewController {
             make.center.equalToSuperview()
         }
        
-//        print("RMCore servisi tetikleniyor...") // 2. RMCore Paketinden Veri Çekme testi
-//        RMService.shared.fetchCharacters()
+        print("RMCore servisi tetikleniyor...") // 2. RMCore Paketinden Veri Çekme testi
+        RMService.shared.fetchCharacters()
     }
 }

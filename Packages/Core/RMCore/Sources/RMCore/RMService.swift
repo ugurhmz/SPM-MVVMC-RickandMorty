@@ -1,5 +1,5 @@
 //
-//  File.swift
+//  RMService.swift
 //  RMCore
 //
 //  Created by rico on 26.12.2025.
@@ -24,7 +24,7 @@ public final class RMService: @unchecked Sendable {
             case .success(let data):
                 print("✅ [RMCore] BAŞARILI! Toplam \(data.results.count) karakter çekildi.")
                 if let first = data.results.first {
-                    print("   ➜ Örnek Karakter: \(first.name)")
+                    print("Örnek Karakter: \(first.name)")
                 }
             case .failure(let error):
                 print("❌ [RMCore] HATA: \(error.localizedDescription)")
