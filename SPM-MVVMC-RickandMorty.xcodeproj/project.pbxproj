@@ -1,0 +1,576 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		1FA994872EFECC9600ADD89B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1FA994682EFECC9500ADD89B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1FA9946F2EFECC9500ADD89B;
+			remoteInfo = "SPM-MVVMC-RickandMorty";
+		};
+		1FA994912EFECC9600ADD89B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1FA994682EFECC9500ADD89B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1FA9946F2EFECC9500ADD89B;
+			remoteInfo = "SPM-MVVMC-RickandMorty";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1FA994702EFECC9500ADD89B /* SPM-MVVMC-RickandMorty.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SPM-MVVMC-RickandMorty.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		1FA994862EFECC9600ADD89B /* SPM-MVVMC-RickandMortyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "SPM-MVVMC-RickandMortyTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		1FA994902EFECC9600ADD89B /* SPM-MVVMC-RickandMortyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "SPM-MVVMC-RickandMortyUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		1FA994982EFECC9600ADD89B /* Exceptions for "SPM-MVVMC-RickandMorty" folder in "SPM-MVVMC-RickandMorty" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 1FA9946F2EFECC9500ADD89B /* SPM-MVVMC-RickandMorty */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		1FA994722EFECC9500ADD89B /* SPM-MVVMC-RickandMorty */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1FA994982EFECC9600ADD89B /* Exceptions for "SPM-MVVMC-RickandMorty" folder in "SPM-MVVMC-RickandMorty" target */,
+			);
+			path = "SPM-MVVMC-RickandMorty";
+			sourceTree = "<group>";
+		};
+		1FA994892EFECC9600ADD89B /* SPM-MVVMC-RickandMortyTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "SPM-MVVMC-RickandMortyTests";
+			sourceTree = "<group>";
+		};
+		1FA994932EFECC9600ADD89B /* SPM-MVVMC-RickandMortyUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "SPM-MVVMC-RickandMortyUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1FA9946D2EFECC9500ADD89B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1FA994832EFECC9600ADD89B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1FA9948D2EFECC9600ADD89B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1FA994672EFECC9500ADD89B = {
+			isa = PBXGroup;
+			children = (
+				1FA994722EFECC9500ADD89B /* SPM-MVVMC-RickandMorty */,
+				1FA994892EFECC9600ADD89B /* SPM-MVVMC-RickandMortyTests */,
+				1FA994932EFECC9600ADD89B /* SPM-MVVMC-RickandMortyUITests */,
+				1FA994712EFECC9500ADD89B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1FA994712EFECC9500ADD89B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1FA994702EFECC9500ADD89B /* SPM-MVVMC-RickandMorty.app */,
+				1FA994862EFECC9600ADD89B /* SPM-MVVMC-RickandMortyTests.xctest */,
+				1FA994902EFECC9600ADD89B /* SPM-MVVMC-RickandMortyUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1FA9946F2EFECC9500ADD89B /* SPM-MVVMC-RickandMorty */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1FA994992EFECC9600ADD89B /* Build configuration list for PBXNativeTarget "SPM-MVVMC-RickandMorty" */;
+			buildPhases = (
+				1FA9946C2EFECC9500ADD89B /* Sources */,
+				1FA9946D2EFECC9500ADD89B /* Frameworks */,
+				1FA9946E2EFECC9500ADD89B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1FA994722EFECC9500ADD89B /* SPM-MVVMC-RickandMorty */,
+			);
+			name = "SPM-MVVMC-RickandMorty";
+			packageProductDependencies = (
+			);
+			productName = "SPM-MVVMC-RickandMorty";
+			productReference = 1FA994702EFECC9500ADD89B /* SPM-MVVMC-RickandMorty.app */;
+			productType = "com.apple.product-type.application";
+		};
+		1FA994852EFECC9600ADD89B /* SPM-MVVMC-RickandMortyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1FA9949E2EFECC9600ADD89B /* Build configuration list for PBXNativeTarget "SPM-MVVMC-RickandMortyTests" */;
+			buildPhases = (
+				1FA994822EFECC9600ADD89B /* Sources */,
+				1FA994832EFECC9600ADD89B /* Frameworks */,
+				1FA994842EFECC9600ADD89B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1FA994882EFECC9600ADD89B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1FA994892EFECC9600ADD89B /* SPM-MVVMC-RickandMortyTests */,
+			);
+			name = "SPM-MVVMC-RickandMortyTests";
+			packageProductDependencies = (
+			);
+			productName = "SPM-MVVMC-RickandMortyTests";
+			productReference = 1FA994862EFECC9600ADD89B /* SPM-MVVMC-RickandMortyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		1FA9948F2EFECC9600ADD89B /* SPM-MVVMC-RickandMortyUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1FA994A12EFECC9600ADD89B /* Build configuration list for PBXNativeTarget "SPM-MVVMC-RickandMortyUITests" */;
+			buildPhases = (
+				1FA9948C2EFECC9600ADD89B /* Sources */,
+				1FA9948D2EFECC9600ADD89B /* Frameworks */,
+				1FA9948E2EFECC9600ADD89B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1FA994922EFECC9600ADD89B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1FA994932EFECC9600ADD89B /* SPM-MVVMC-RickandMortyUITests */,
+			);
+			name = "SPM-MVVMC-RickandMortyUITests";
+			packageProductDependencies = (
+			);
+			productName = "SPM-MVVMC-RickandMortyUITests";
+			productReference = 1FA994902EFECC9600ADD89B /* SPM-MVVMC-RickandMortyUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1FA994682EFECC9500ADD89B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					1FA9946F2EFECC9500ADD89B = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					1FA994852EFECC9600ADD89B = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 1FA9946F2EFECC9500ADD89B;
+					};
+					1FA9948F2EFECC9600ADD89B = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 1FA9946F2EFECC9500ADD89B;
+					};
+				};
+			};
+			buildConfigurationList = 1FA9946B2EFECC9500ADD89B /* Build configuration list for PBXProject "SPM-MVVMC-RickandMorty" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1FA994672EFECC9500ADD89B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1FA994712EFECC9500ADD89B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1FA9946F2EFECC9500ADD89B /* SPM-MVVMC-RickandMorty */,
+				1FA994852EFECC9600ADD89B /* SPM-MVVMC-RickandMortyTests */,
+				1FA9948F2EFECC9600ADD89B /* SPM-MVVMC-RickandMortyUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1FA9946E2EFECC9500ADD89B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1FA994842EFECC9600ADD89B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1FA9948E2EFECC9600ADD89B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1FA9946C2EFECC9500ADD89B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1FA994822EFECC9600ADD89B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1FA9948C2EFECC9600ADD89B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1FA994882EFECC9600ADD89B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1FA9946F2EFECC9500ADD89B /* SPM-MVVMC-RickandMorty */;
+			targetProxy = 1FA994872EFECC9600ADD89B /* PBXContainerItemProxy */;
+		};
+		1FA994922EFECC9600ADD89B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1FA9946F2EFECC9500ADD89B /* SPM-MVVMC-RickandMorty */;
+			targetProxy = 1FA994912EFECC9600ADD89B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1FA9949A2EFECC9600ADD89B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GFWJUABSS9;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "SPM-MVVMC-RickandMorty/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ugurhmz.SPM-MVVMC-RickandMorty";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1FA9949B2EFECC9600ADD89B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GFWJUABSS9;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "SPM-MVVMC-RickandMorty/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ugurhmz.SPM-MVVMC-RickandMorty";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		1FA9949C2EFECC9600ADD89B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = GFWJUABSS9;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1FA9949D2EFECC9600ADD89B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = GFWJUABSS9;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1FA9949F2EFECC9600ADD89B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GFWJUABSS9;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ugurhmz.SPM-MVVMC-RickandMortyTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SPM-MVVMC-RickandMorty.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SPM-MVVMC-RickandMorty";
+			};
+			name = Debug;
+		};
+		1FA994A02EFECC9600ADD89B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GFWJUABSS9;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ugurhmz.SPM-MVVMC-RickandMortyTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SPM-MVVMC-RickandMorty.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SPM-MVVMC-RickandMorty";
+			};
+			name = Release;
+		};
+		1FA994A22EFECC9600ADD89B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GFWJUABSS9;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ugurhmz.SPM-MVVMC-RickandMortyUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "SPM-MVVMC-RickandMorty";
+			};
+			name = Debug;
+		};
+		1FA994A32EFECC9600ADD89B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GFWJUABSS9;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ugurhmz.SPM-MVVMC-RickandMortyUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "SPM-MVVMC-RickandMorty";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1FA9946B2EFECC9500ADD89B /* Build configuration list for PBXProject "SPM-MVVMC-RickandMorty" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1FA9949C2EFECC9600ADD89B /* Debug */,
+				1FA9949D2EFECC9600ADD89B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1FA994992EFECC9600ADD89B /* Build configuration list for PBXNativeTarget "SPM-MVVMC-RickandMorty" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1FA9949A2EFECC9600ADD89B /* Debug */,
+				1FA9949B2EFECC9600ADD89B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1FA9949E2EFECC9600ADD89B /* Build configuration list for PBXNativeTarget "SPM-MVVMC-RickandMortyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1FA9949F2EFECC9600ADD89B /* Debug */,
+				1FA994A02EFECC9600ADD89B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1FA994A12EFECC9600ADD89B /* Build configuration list for PBXNativeTarget "SPM-MVVMC-RickandMortyUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1FA994A22EFECC9600ADD89B /* Debug */,
+				1FA994A32EFECC9600ADD89B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1FA994682EFECC9500ADD89B /* Project object */;
+}
